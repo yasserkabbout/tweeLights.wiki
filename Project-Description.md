@@ -12,7 +12,32 @@ What if you have the most lovable and attractable holiday lights in town? What i
 
 To satisfy these intentions, we established a system by using a RaspberryPi 3 and Mutli-color LED bulbs. On each day, the system will analyse the social feeds and mentions on twitter, then decide automatically which color to power-on the bulbs with.
 
+## Materials needed
+1. RaspberryPi 3
+1. USB Cable
+1. BreadBoard (or Groove Shield)
+1. Jumper Cables
+1. Multi-Color LED Bulbs
+1. Python Coding Skills 👨‍💻/👩‍💻 
+
 ## How it works?
+1. The Python code will be running on the Raspberry pi 3 24/7.
+1. The program will collect the feeds on twitter about holiday lights' color on an hourly basis, each day. 
+1. The program will collect the customers' mentions on twitter (lets say Amazon store) about preferred holiday lights' color, on an hourly basis, each day.
+1. The program will analyse the collected tweets.
+1. The program will decide the best color to power-on the light bulbs with.
+
+# Where are we now? 🏃 
+The project has just started. If you are interested in this project, please keep following the Github page for now. We will be having a website, and a social account on twitter soon.
+
+The project's code and prototype will be done by the end of May 2018.
+
+Please note that this project is an open source one. Feel free to modify and share the code.
+
+
+
+
+
  
 
 
