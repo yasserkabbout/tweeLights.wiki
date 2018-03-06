@@ -16,7 +16,7 @@ This document lists all the requirements needed for this project development. Th
 
 # Functional Requirements
 **TODO: Elaborate this list**
-1. The system will be running 24/7.
+1. The system will be running 24/7 (99% uptime).
 1. The system will be collecting tweets mentioning holiday lights' color from tweets on an hourly basis for 24 hours in a day, 7 days in a week.
 1. The system will be anlaysing the collected tweets on an hourly basis, then decide upon the most favorite color for the holiday light bulbs.
 1. The system will update the LED color on an hourly basis according to its decision in Requirement 3.
