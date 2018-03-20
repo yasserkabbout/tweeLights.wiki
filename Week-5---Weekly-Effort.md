@@ -9,7 +9,7 @@
 
 
 ## Total Time spent
-### 2 hrs
+### 3 hrs
 * Sunday (3hrs approx. | 23:00 -> 02:10)
 
 
