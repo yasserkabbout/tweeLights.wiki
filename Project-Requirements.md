@@ -1,3 +1,6 @@
+# NOTE! This is not the RSD document. This was used only to elaborate some of the functional and non-functional requirements. The RSD (Requirements Specification Document) is available on the code page as a PDF document called tweeLights_RSD.
+
+
 # Overview
 This document lists all the requirements needed for this project development. This document will be used in the design phase in order to design all the system's functionalities effectively. 
 
