@@ -1,0 +1,1 @@
+This is a mockup (DEMO) press release to be sent to all the journals in Istanbul, Turkey. It will be uplaoded by the end of this week.
