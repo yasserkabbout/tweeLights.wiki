@@ -14,7 +14,12 @@
 
 :surfer: **[7. Team SWOT Analysis](https://github.com/yasserkabbout/tweeLights/wiki/7.-Project's-Team-SWOT-Analysis)**
 
-:computer: **[We are live! Click here](http://tweelights.yasserkabbout.com/)**
+:scroll:  **[ 8. Change Request #1](https://github.com/yasserkabbout/tweeLights/blob/master/images/tweeLights%20Change%20Request%20%231.pdf)**
 
+
+  📑 **[ 9. Git Cheat Sheet](https://github.com/yasserkabbout/tweeLights/blob/master/images/github-git-cheat-sheet.pdf)**
+
+
+:computer: **[We are live! Click here](http://tweelights.yasserkabbout.com/)**
 
 `Talk is cheap. Show me the code!`
